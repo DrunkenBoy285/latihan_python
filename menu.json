@@ -1,0 +1,72 @@
+[
+    {
+        "jenis": "ayam",
+        "kg": 5.0,
+        "subtotal": 75000.0,
+        "diskon": 7500.0,
+        "total": 67500.0
+    },
+    {
+        "jenis": "sapi",
+        "kg": 7.0,
+        "subtotal": 84000.0,
+        "diskon": 12600.0,
+        "total": 71400.0
+    },
+    {
+        "jenis": "babi",
+        "kg": 10.0,
+        "subtotal": 100000.0,
+        "diskon": 12000.0,
+        "total": 88000.0
+    },
+    {
+        "jenis": "ayam",
+        "kg": 6.0,
+        "subtotal": 90000.0,
+        "diskon": 9000.0,
+        "total": 81000.0
+    },
+    {
+        "jenis": "ayam",
+        "kg": 6.0,
+        "subtotal": 90000.0,
+        "diskon": 9000.0,
+        "total": 81000.0
+    },
+    {
+        "jenis": "sapi",
+        "kg": 8.0,
+        "subtotal": 96000.0,
+        "diskon": 14400.0,
+        "total": 81600.0
+    },
+    {
+        "jenis": "babi",
+        "kg": 10.0,
+        "subtotal": 100000.0,
+        "diskon": 12000.0,
+        "total": 88000.0
+    },
+    {
+        "jenis": "ayam",
+        "kg": 5.0,
+        "subtotal": 75000.0,
+        "diskon": 7500.0,
+        "total": 67500.0
+    },
+    {
+        "jenis": "sapi",
+        "kg": 5.0,
+        "subtotal": 60000.0,
+        "diskon": 9000.0,
+        "total": 51000.0
+    },
+    {
+        "jenis": "babi",
+        "kg": 10.0,
+        "subtotal": 100000.0,
+        "diskon": 12000.0,
+        "total": 88000.0
+    }
+]
